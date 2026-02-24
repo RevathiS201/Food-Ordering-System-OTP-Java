@@ -5,7 +5,7 @@ public class Main {
 
         Scanner sc = new Scanner(System.in);
 
-        System.out.println(" Welcome to Food Ordering System =====");
+        System.out.println(" Welcome to Food Ordering System ");
 
         System.out.print("Enter your name: ");
         String name = sc.nextLine();
